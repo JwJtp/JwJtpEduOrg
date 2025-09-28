@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex JwJtp Trading Academy - Master Your Trading Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* CSS Reset & Global Styles */
+       /* CSS Reset & Global Styles */
+:root {
+    --primary-color: #6a00ff; /* Deep Violet - Vibrant Primary */ 
+    --primary-light: #9b57ff;
+    --primary-dark: #4d00b3;
+    --secondary-color: #00e676; /* Bright Green - Vibrant Secondary */
+    --secondary-light: #69f0ae;
+    --secondary-dark: #00a85e;
+    --accent-color: #ffc107; /* Amber - Highlighting Accent */
+    --light-bg: #ffffff; /* Pure White Background */
+    --mid-bg: #f0f4f8; /* Light Gray for sections/cards */
+    --dark-bg: #e2e8f0; /* Slightly darker gray for deeper elements */
+    --text-dark: #2c3e50; /* Dark Charcoal for main text */
+    --text-light: #4a5568; /* Slightly lighter dark for secondary text */
+    --border-color: #cbd5e0; /* Subtle border for light theme */
+    --success-color: #28a745; /* Standard success green */
+    --error-color: #dc3545; /* Standard error red */
+    --shadow-light: rgba(0, 0, 0, 0.08);
+    --shadow-medium: rgba(0, 0, 0, 0.15);
+    --shadow-deep: rgba(0, 0, 0, 0.25);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+    color: var(--text-dark); /* Headings are dark */
+    font-weight: 800;
+    line-height: 1.2;
+    text-shadow: 0 1px 3px var(--shadow-light); /* Subtle text shadow */
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h3 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); }
+h4 { font-size: clamp(1.2rem, 2.8vw, 1.6rem); }
+
+a {
+    color: var(--primary-color); /* Primary color for links */
+    text-decoration: none;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-dark); /* Darker primary on hover */
+    text-shadow: 0 0 5px rgba(106, 0, 255, 0.3); /* Subtle glow */
+}
+
+ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+ul li {
+    position: relative;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    font-size: 1.05rem;
+    color: var(--text-light); /* List item text is slightly lighter */
+}
+
+ul li::before {
+    content: '✓'; /* Checkmark bullet for vibrancy */
+    color: var(--secondary-color); /* Secondary color for bullets */
+    font-size: 1.4em;
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px var(--shadow-medium); /* Clearer shadows */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.section {
+    padding: 100px 0;
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    overflow: hidden;
+    background-color: var(--light-bg); /* Default section background */
+}
+
+.section:last-of-type {
+    border-bottom: none;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 80px;
+    position: relative;
+}
+
+.section-title h2 {
+    display: inline-block;
+    padding-bottom: 15px;
+    border-bottom: 4px solid var(--secondary-color); /* Secondary color underline */
+    animation: fadeInDown 1s ease-out;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color)); /* Vibrant gradient for title */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.grid {
+    display: grid;
+    gap: 40px;
+}
+
+.grid-2-cols {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.hidden { display: none !important; }
+
+/* Animations - Adjusted for light background */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInUp {
+    from { transform: translateY(80px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInDown {
+    from { transform: translateY(-80px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+    backdrop-filter: blur(10px);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    animation: fadeInDown 0.8s ease-out;
+    box-shadow: 0 4px 15px var(--shadow-light); /* Subtle shadow */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 5px rgba(0,0,0,0.1); /* Subtle dark shadow for contrast */
+}
+
+/* Desktop Navigation */
+header nav {
+    display: flex;
+}
+
+header nav a {
+    color: var(--text-dark); /* Dark text for links */
+    margin: 0 20px;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+header nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: var(--secondary-color); /* Secondary color underline */
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    transition: width 0.4s ease-in-out, background-color 0.3s ease;
+}
+
+header nav a:hover::after {
+    width: 100%;
+    background-color: var(--primary-color); /* Primary color on hover */
+}
+
+#logoutBtn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px var(--shadow-medium);
+}
+
+#logoutBtn:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--shadow-deep);
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 35px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 4px;
+    background-color: var(--primary-color); /* Primary color for hamburger */
+    border-radius: 5px;
+    transition: all 0.4s ease-in-out;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-20px);
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+}
+
+/* Mobile Navigation Overlay */
+.mobile-nav-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.98); /* Near full opacity white */
+    backdrop-filter: blur(15px);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+.mobile-nav-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.mobile-nav-overlay nav {
+    flex-direction: column;
+    text-align: center;
+}
+
+.mobile-nav-overlay nav a {
+    font-size: 2.2rem;
+    margin: 20px 0;
+    color: var(--primary-color); /* Primary color for mobile links */
+    font-weight: 700;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.mobile-nav-overlay nav a:hover {
+    color: var(--primary-dark);
+    transform: translateX(10px);
+}
+
+
+/* Form Wrapper for Signup/Login */
+.form-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, var(--light-bg) 0%, var(--mid-bg) 100%); /* Light gradient */
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.form-container {
+    background-color: var(--mid-bg);
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px var(--shadow-medium); /* Clearer shadow */
+    width: 100%;
+    max-width: 500px;
+    animation: slideInUp 1s ease-out;
+    border: 1px solid var(--border-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.form-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(var(--primary-color), 0.1) 0%, transparent 70%);
+    opacity: 0.2; /* Lighter opacity */
+    animation: rotateGradient 15s linear infinite;
+    z-index: 0;
+}
+
+@keyframes rotateGradient {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.form-container > * {
+    position: relative;
+    z-index: 1;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--text-dark);
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--dark-bg); /* Slightly darker background for inputs */
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: var(--text-dark); /* Dark text for input values */
+    font-size: 1.05rem;
+    transition: border-color 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(106, 0, 255, 0.3), 0 0 15px rgba(106, 0, 255, 0.2);
+    background-color: var(--dark-bg);
+}
+
+/* Specific styling for select elements */
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%204%205%22%3E%3Cpath%20fill%3D%22%232c3e50%22%20d%3D%22M2%200L0%202h4zm0%205L0%203h4z%22%2F%3E%3C%2Fsvg%3E'); /* Dark arrow for light background */
+    background-repeat: no-repeat;
+    background-position: right 20px center;
+    background-size: 10px 12px;
+    padding-right: 40px;
+}
+
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-light); /* Lighter dark text for icon */
+    cursor: pointer;
+    padding: 8px;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: var(--primary-color);
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px var(--shadow-medium);
+    text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, var(--primary-light) 0%, var(--secondary-color) 100%);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px var(--shadow-deep);
+}
+
+.btn-secondary {
+    width: 100%;
+    padding: 18px;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: transparent;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    box-shadow: 0 2px 10px var(--shadow-light);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px var(--shadow-medium);
+}
+
+.form-buttons {
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+}
+.form-buttons .btn-primary,
+.form-buttons .btn-secondary {
+    width: 100%;
+}
+
+
+.form-switch {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-light);
+    font-size: 1.05rem;
+}
+
+.form-switch a {
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--secondary-color);
+}
+.form-switch a:hover {
+    color: var(--secondary-dark);
+    text-shadow: 0 0 5px rgba(0, 230, 118, 0.3);
+}
+
+/* Home Page Sections */
+.hero {
+    text-align: center;
+    padding: 150px 0;
+    background: url('https://images.unsplash.com/photo-1590283187121-b3b334200676?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    color: white; /* Still white text over hero image */
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6); /* Dark overlay for text readability */
+    z-index: -1;
+}
+
+.hero h1 {
+    margin-bottom: 25px;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.7);
+    font-size: clamp(3rem, 7vw, 5rem);
+    background: linear-gradient(to right, var(--accent-color), white, var(--secondary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #e0e7ff; /* Lighter text over dark overlay */
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.card {
+    background-color: var(--mid-bg); /* Mid-gray for cards */
+    padding: 40px;
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    height: 100%;
+    border: 1px solid var(--border-color);
+    position: relative;
+    overflow: hidden;
+    animation: slideInUp 0.8s ease-out forwards;
+    box-shadow: 0 10px 30px var(--shadow-light);
+}
+
+/* Card Hover Effect */
+.card::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -20%;
+    width: 140%;
+    height: 140%;
+    background: radial-gradient(circle at center, rgba(var(--primary-color), 0.05) 0%, rgba(var(--secondary-color), 0.05) 50%, transparent 70%); /* Lighter gradient hover */
+    opacity: 0;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 0;
+    border-radius: 20px;
+    transform: scale(0.8);
+}
+
+.card:hover::before {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px var(--shadow-medium); /* Clearer shadow on hover */
+}
+
+.card > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* About Us */
+.staff-profiles {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.staff-profile {
+    text-align: center;
+}
+.staff-profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    margin: 0 auto 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px var(--shadow-light);
+}
+.staff-profile img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 10px rgba(106, 0, 255, 0.3), 0 0 20px var(--primary-color);
+}
+
+.testimonials {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+.testimonial-card {
+    font-style: italic;
+    border-left: 6px solid var(--secondary-color); /* Secondary color border */
+    padding-left: 25px;
+    background-color: var(--dark-bg); /* Darker gray for contrast */
+    box-shadow: 0 5px 15px var(--shadow-light);
+    color: var(--text-light); /* Lighter dark text for quote */
+}
+.testimonial-card footer {
+    margin-top: 20px;
+    font-style: normal;
+    font-weight: 700;
+    text-align: right;
+    color: var(--secondary-color);
+    text-shadow: 0 0 5px rgba(0, 230, 118, 0.2);
+}
+
+/* Trading Journal & Contact Us News Box */
+.news-box {
+    background-color: var(--dark-bg);
+    padding: 25px;
+    border-radius: 15px;
+    height: 450px;
+    overflow-y: auto;
+    margin-top: 40px;
+    border: 1px solid var(--border-color);
+    box-shadow: inset 0 2px 10px rgba(0,0,0,0.1); /* Lighter inset shadow */
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-color) var(--dark-bg);
+}
+.news-box::-webkit-scrollbar {
+    width: 10px;
+}
+.news-box::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+    border-radius: 10px;
+}
+.news-box::-webkit-scrollbar-thumb {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    border: 2px solid var(--dark-bg);
+}
+
+.news-item {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(var(--border-color), 0.7); /* Slightly stronger border */
+    font-size: 0.95rem;
+    animation: fadeIn 0.6s ease-in-out;
+    color: var(--text-light); /* News item text */
+}
+.news-item:last-child {
+    border-bottom: none;
+}
+.news-item .time {
+    color: var(--secondary-color);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 8px;
+}
+textarea {
+    resize: vertical;
+}
+
+/* Trading Courses */
+.course-card h4 {
+    color: var(--primary-color); /* Primary color for course titles */
+    margin-bottom: 15px;
+}
+.read-more-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease-out, opacity 0.6s ease-out;
+    opacity: 0;
+}
+.read-more-content.show {
+    max-height: 250px;
+    opacity: 1;
+}
+.read-more-btn {
+    background: none;
+    border: none;
+    color: var(--secondary-color); /* Secondary color for read more */
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+.read-more-btn:hover {
+    color: var(--secondary-dark);
+    transform: translateX(5px);
+}
+.read-more-btn .material-icons {
+    font-size: 1.3em;
+    transition: transform 0.3s ease;
+}
+.read-more-btn.active .material-icons {
+    transform: rotate(180deg);
+}
+
+/* Smart Money */
+.pyramid-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 400px;
+    padding: 30px;
+}
+.pyramid {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 100%;
+    max-width: 550px;
+}
+.pyramid-level {
+    background: linear-gradient(45deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white; /* White text on pyramid levels */
+    text-align: center;
+    font-weight: 700;
+    padding: 18px 25px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    width: 100%;
+    box-shadow: 0 6px 15px var(--shadow-medium);
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle white border */
+}
+.pyramid-level:hover {
+    transform: translateY(-5px) scale(1.02);
+    background: linear-gradient(45deg, var(--primary-light), var(--secondary-color));
+    box-shadow: 0 10px 25px var(--shadow-deep);
+}
+/* Specific widths for pyramid levels */
+.pyramid-level:nth-child(1) { width: 100%; font-size: 1.2rem; }
+.pyramid-level:nth-child(2) { width: 92%; }
+.pyramid-level:nth-child(3) { width: 84%; }
+.pyramid-level:nth-child(4) { width: 76%; }
+.pyramid-level:nth-child(5) { width: 68%; }
+.pyramid-level:nth-child(6) { width: 60%; font-size: 1rem; }
+
+
+/* Notification */
+#notification {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    padding: 18px 30px;
+    border-radius: 10px;
+    color: white; /* White text on notifications */
+    font-weight: 700;
+    z-index: 2000;
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 20px var(--shadow-medium);
+}
+#notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+#notification.success { background-color: var(--success-color); }
+#notification.error { background-color: var(--error-color); }
+#notification .material-icons {
+    font-size: 1.8em;
+}
+
+/* Footer */
+footer 
+{
+    background-color: var(--mid-bg); /* Mid-gray for footer */
+    padding: 50px 0;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -4px 15px var(--shadow-light);
+}
+.footer-links 
+{
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 40px;
+    color: var(--text-light); /* Lighter dark text for footer links */
+}
+.footer-links p 
+{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.05rem;
+}
+.footer-links a 
+{
+    color: var(--text-light);
+    font-weight: 600;
+}
+.footer-links a:hover 
+{
+    color: var(--primary-color);
+    text-shadow: 0 0 5px rgba(106, 0, 255, 0.2);
+}
+
+.policy-content 
+{
+    margin-top: 25px;
+    text-align: left;
+    background: var(--dark-bg); /* Darker gray background */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px var(--shadow-medium);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid var(--border-color);
+    animation: fadeIn 0.6s ease-in-out;
+    max-height: 70vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-color) var(--dark-bg);
+    color: var(--text-dark); /* Dark text for policy content */
+}
+.policy-content::-webkit-scrollbar 
+{
+    width: 10px;
+}
+.policy-content::-webkit-scrollbar-track 
+{
+    background: var(--dark-bg);
+    border-radius: 10px;
+}
+.policy-content::-webkit-scrollbar-thumb 
+{
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    border: 2px solid var(--dark-bg);
+}
+
+.privacy-icon 
+{
+    width: 120px;
+    height: 120px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.privacy-icon:hover 
+{
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px var(--shadow-medium), 0 0 15px var(--primary-color);
+}
+
+/* --- Contact Us Section --- */
+.section#contact 
+{
+    background-color: var(--light-bg); /* White background for contact section */
+    padding: 100px 0;
+}
+
+.section#contact .grid-2-cols 
+{
+    align-items: flex-start;
+}
+
+.section#contact h3 
+{
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    animation: fadeInDown 0.9s ease-out;
+    background: linear-gradient(to right, var(--secondary-color), var(--accent-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.section#contact img
+{
+    border-radius: 15px;
+    box-shadow: 0 8px 25px var(--shadow-medium);
+    margin-bottom: 40px;
+    animation: fadeIn 1.2s ease-out;
+}
+
+.section#contact p 
+{
+    color: var(--text-light); /* Lighter dark text for contact body */
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+    animation: fadeIn 1.4s ease-out;
+}
+
+#contactForm 
+{
+    background-color: var(--mid-bg); /* Mid-gray for contact form */
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-medium);
+    border: 1px solid var(--border-color);
+    animation: slideInUp 1s ease-out;
+}
+
+#contactForm .form-group 
+{
+    margin-bottom: 25px;
+}
+
+#contactForm .form-group label 
+{
+    color: var(--text-dark);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#contactForm .form-group input,
+#contactForm .form-group textarea,
+#contactForm .form-group select 
+{
+    background-color: var(--dark-bg); /* Darker gray for input backgrounds */
+    border: 1px solid var(--border-color);
+    color: var(--text-dark); /* Dark text for input values */
+    padding: 15px 18px;
+    border-radius: 10px;
+    font-size: 1.05em;
+}
+
+#contactForm .form-group input:focus,
+#contactForm .form-group textarea:focus,
+#contactForm .form-group select:focus 
+{
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(106, 0, 255, 0.3);
+}
+
+#contactForm .form-group textarea 
+{
+    min-height: 150px;
+}
+
+/* Custom dropdown arrow for select elements in contact form */
+#contactForm .form-group select 
+{
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%204%205%22%3E%3Cpath%20fill%3D%22%232c3e50%22%20d%3D%22M2%200L0%202h4zm0%205L0%203h4z%22%2F%3E%3C%2Fsvg%3E');
+    background-position: right 20px center;
+    background-size: 10px 12px;
+}
+
+
+#contactForm .btn-primary 
+{
+    display: inline-block;
+    width: auto;
+    min-width: 180px;
+    padding: 16px 35px;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    align-self: flex-start;
+}
+/* --- End Contact Us Section --- */
+
+/* Responsive Design */
+@media(max-width: 900px) 
+{
+    .grid-2-cols { grid-template-columns: 1fr; gap: 60px; }
+    .hero { padding: 100px 0; }
+    .section { padding: 80px 0; }
+    .section-title { margin-bottom: 50px; }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.4rem; }
+    .pyramid-level { padding: 15px 20px; }
+
+    .section#contact {
+        padding: 80px 0;
+    }
+    #contactForm {
+        padding: 40px 30px;
+    }
+    .section#contact img {
+        margin-bottom: 30px;
+    }
+
+    #contactForm .form-buttons .btn-primary,
+    #contactForm .form-buttons .btn-secondary {
+        width: auto;
+        flex: 1;
+    }
+}
+
+@media(max-width: 768px) {
+    header nav {
+        display: none;
+    }
+    .menu-toggle {
+        display: flex;
+    }
+    #logoutBtn {
+        display: none;
+    }
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .header-left 
+    {
+        gap: 25px;
+    }
+    .mobile-nav-overlay nav a {
+        font-size: 1.8rem;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+    .staff-profile img {
+        width: 140px;
+        height: 140px;
+    }
+    .form-container {
+        padding: 40px 30px;
+    }
+}
+
+
+@media(max-width: 600px) 
+{
+    .hero { padding: 80px 0; }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.8rem; }
+    .form-container { padding: 35px 25px; }
+    .footer-links { flex-direction: column; gap: 15px; }
+
+    #contactForm 
+    {
+        padding: 30px 20px;
+    }
+    #contactForm .btn-primary 
+    {
+        min-width: unset;
+        width: 100%;
+        padding: 16px 25px;
+        font-size: 1.1rem;
+    }
+    .form-buttons 
+    {
+        flex-direction: column;
+    }
+    #paymentForm .grid-2-cols 
+    {
+        grid-template-columns: 1fr;
+    }
+    .mobile-nav-overlay nav a 
+    {
+        font-size: 1.5rem;
+    }
+}
+#mainNav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color:black; /* adjust to theme */
+  display: inline-flex;
+  align-items: center;
+}
+
+#mainNav a i {
+  margin-right: 6px;
+  color: inherit; /* keeps icons same as text */
+}
+
+
+   .flex-rotate-img {
+  border-radius: 50%;
+  border: 2px solid blue;
+  box-shadow: 0 0 10px blue;
+  animation: flexRotate 1.5s ease-out forwards; /* runs once */
+}
+
+@keyframes flexRotate {
+  0%   { transform: rotate(0deg) scale(1); }
+  40%  { transform: rotate(20deg) scale(1.1); } /* tilt + flex */
+  70%  { transform: rotate(-10deg) scale(0.95); } /* bounce back */
+  100% { transform: rotate(0deg) scale(1); } /* stop at normal */
+}
+.form-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* SPECIFIC WRAPPERS */
+#signupPage {
+    background: url('https://i.pinimg.com/736x/8c/35/f3/8c35f3e9ba30c0c4b3f08ae3a3527af9.jpg') 
+                no-repeat center center / cover;
+}
+
+#loginPage {
+    background: url('https://i.pinimg.com/736x/8c/35/f3/8c35f3e9ba30c0c4b3f08ae3a3527af9.jpg') 
+                no-repeat center center / cover;
+}
+
+/* FORM CONTAINER */
+.form-container {
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    color: #fff;
+    position: relative;
+    z-index: 1;
+    max-width: 400px;
+    width: 100%;
+}
+
+/* SIGNUP FORM CONTAINER BACKGROUND */
+#signupPage .form-container {
+    background: url('https://i.pinimg.com/736x/b7/c6/91/b7c6917437a3cb733c398d7edf1bc49b.jpg') 
+                no-repeat center center / cover;
+}
+
+/* LOGIN FORM CONTAINER BACKGROUND */
+#loginPage .form-container {
+    background: url('https://i.pinimg.com/736x/96/ae/86/96ae8624eded2924823c657bec1bd8e6.jpg') 
+                no-repeat center center / cover;
+}
+
+/* OPTIONAL OVERLAY FOR READABILITY */
+.form-container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.4);
+    border-radius: 20px;
+    z-index: 0;
+}
+
+.form-container * {
+    position: relative;
+    z-index: 1;
+}
+
+</style>
+</head>
+<body>
+    <!-- Marquee Section -->
+
+   <marquee behavior="scroll" direction="left" scrollamount="15">
+  <b><u>🚀 Two Free Profitable Demo Calls!! • 📞 Limited Offer • 🚀 Two Free Profitable Demo Calls!! • 📞 Limited Offer •!!! 💥💥Boomm🎉🎉</u></b>
+</marquee>
+
+  
+    <div id="notification"></div>
+
+    <!-- Login/Signup Pages -->
+    <section id="signupPage" class="form-page-wrapper">
+    
+        <div class="form-container">
+         
+            <div class="logo-container" style="text-align:center; margin-bottom: 20px;">
+                <center>
+                   <img src="https://i.pinimg.com/736x/50/f6/f0/50f6f003309f67af4f15ed8e7a1b06bb.jpg" 
+     width="100px" height="100px"  class="flex-rotate-img"
+     style="border-radius: 50%; box-shadow: 0 0 10px green; border: 2px solid blue;">
+
+                </center>
+            </div>
+            <h2>Create Your Apex JwJtp Academy Account</h2>
+            <form id="signupForm" novalidate>
+                <div class="form-group">
+                    <label for="signupUsername">Username</label>
+                    <input id="signupUsername" type="text" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input id="signupEmail" type="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <div class="password-wrapper">
+                        <input id="signupPassword" type="password" required autocomplete="new-password">
+                        <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                            <i class="material-icons">visibility</i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+            <p class="form-switch">Already have an account? <a id="switchToLogin">Log In</a></p>
+        </div>
+    </section>
+
+    <section id="loginPage" class="form-page-wrapper hidden">
+      
+        <div class="form-container">
+            <div class="logo-container" style="text-align:center; margin-bottom: 20px;">
+                <center>
+                     <img src="https://i.pinimg.com/736x/50/f6/f0/50f6f003309f67af4f15ed8e7a1b06bb.jpg" 
+     width="100px" height="100px" class="flex-rotate-img"
+     style="border-radius: 50%; box-shadow: 0 0 10px green; border: 2px solid blue;">
+
+                </center>
+            </div>
+            <h2>Welcome Back to Apex JwJtp Academy</h2>
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input id="loginEmail" type="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <div class="password-wrapper">
+                        <input id="loginPassword" type="password" required autocomplete="current-password">
+                        <button type="button" class="toggle-password" aria-label="Toggle password visibility"><i class="material-icons">visibility</i></button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Log In</button>
+            </form>
+            <p class="form-switch">Don't have an account? <a id="switchToSignup">Sign Up</a></p>
+        </div>
+    </section>
+
+    <!-- Main Content Area (Hidden until logged in) -->
+    <main id="homePage" class="hidden">
+
+        <header>
+            <div class="container header-content">
+                <div class="header-left">
+                   <img src="https://i.pinimg.com/736x/50/f6/f0/50f6f003309f67af4f15ed8e7a1b06bb.jpg" 
+     width="100px" height="100px" class="flex-rotate-img"
+     style="border-radius: 50%; box-shadow: 0 0 10px green; border: 2px solid blue;">
+
+                    <div class="logo">Apex JwJtp Trading</div>
+                    <nav id="mainNav">
+                      <a href="#about"><i class="fas fa-users"></i> About</a>
+  <a href="#courses"><i class="fas fa-chalkboard-teacher"></i> Courses</a>
+  <a href="#smart-money"><i class="fas fa-coins"></i> Smart Money</a>
+  <a href="#blogs"><i class="fas fa-blog"></i> Blogs</a>
+  <a href="#fees"><i class="fas fa-money-bill-wave"></i> Fees</a>
+  <a href="#journal"><i class="fas fa-book"></i> Journal</a>
+                      
+                    </nav>
+                </div>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+       <section class="hero" style="background-image: url('https://i.pinimg.com/736x/f3/c9/c2/f3c9c2de1dc4430186ad0ad496d6fc31.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 80px 20px; color: white;">
+    <div class="container">
+        <h1>Master the Markets. Secure Your Future.</h1>
+        <p>Apex JwJtp Trading Academy provides the expert knowledge, cutting-edge tools, and live mentorship you need to trade with confidence and consistency. Transform your financial journey with our proven strategies.</p>
+        <a href="#courses" class="btn-primary" style="display: inline-block; width: auto; padding: 15px 30px;">Explore Courses</a>
+    </div>
+</section>
+
+
+
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title"><h2>About Us</h2></div>
+                <div class="grid grid-2-cols">
+                    <div>
+                        <h3>Our Mission: To Empower Every Trader</h3>
+                        <p>We believe that financial success through trading is achievable for anyone with the right education and discipline. Our mission is to demystify the stock market, breaking down complex concepts into actionable strategies. We're committed to providing a transparent, supportive learning environment where students can thrive.</p>
+                        <h3>Why Choose Apex JwJtp Trading Academy?</h3>
+                        <ul>
+                            <li><strong>Expert-Led Training:</strong> Learn directly from seasoned traders with years of market experience.</li>
+                            <li><strong>Practical, Actionable Strategies:</strong> Our courses focus on real-world application, not just theory.</li>
+                            <li><strong>Dedicated Mentorship:</strong> Get personalized guidance and feedback to accelerate your learning curve.</li>
+                            <li><strong>Supportive Community:</strong> Join a network of like-minded individuals for shared growth and insights.</li>
+                            <li><strong>Risk Management Focus:</strong> We prioritize capital preservation and sustainable growth above all else.</li>
+                        </ul>
+                    </div>
+                    <!-- Specific Unsplash image for consistent appearance -->
+                    <img src="https://i.pinimg.com/736x/1f/9f/82/1f9f825beafaa037012dc100fa074de8.jpg" alt="A modern office with a team discussing charts on a large screen." style="box-shadow: 0 8px 20px rgba(0,0,0,0.3);">
+                </div>
+                
+                <h3 style="text-align:center; margin-top: 80px; margin-bottom: 40px;">Meet Our Experts</h3>
+                <div class="grid staff-profiles">
+                    <div class="card staff-profile">
+                        <img src="https://i.pinimg.com/736x/1b/d9/9d/1bd99df9db7078134f873c386f2433b0.jpg" alt="Profile of Jane Smith">
+                        <h4>Joseph</h4><br>
+                        <p>Founder & Chief Analyst</p>
+                        <p class="text-dark">With over 15 years in financial markets, Joseph specializes in algorithmic trading and macroeconomics. His vision is to make complex trading concepts accessible to everyone.</p>
+                    </div>
+                    <div class="card staff-profile">
+                        <img src="https://i.pinimg.com/736x/18/b8/15/18b8157f03cde5d597907a8b4115d1c8.jpg" alt="Profile of Michael Doe">
+                        <h4>Mrs.Ashwini</h4><br>
+                        <p>Head of Risk Management</p>
+                        <p class="text-dark">Mrs.Ashwini brings a decade of experience in institutional risk management. she champions capital preservation and teaches robust strategies to protect your trading capital.</p>
+                    </div>
+                    <div class="card staff-profile">
+                        <img src="https://i.pinimg.com/736x/04/7c/dc/047cdc2fa56a8e12e522904f8da358d8.jpg" alt="Profile of Laura Chen">
+                        <h4>Ruth Elizabeth</h4><br>
+                        <p>Lead Trading Educator</p>
+                        <p class="text-dark">Ruth Elizabeth is renowned for her clear teaching style and expertise in price action analysis. She focuses on building a solid foundation for new traders and refining techniques for experienced ones.</p>
+                    </div>
+                </div>
+
+                <h3 style="text-align:center; margin-top: 80px; margin-bottom: 40px;">How We Work: Your Path to Long-Term Success</h3>
+                <div class="grid grid-2-cols" style="gap: 50px;">
+                    <div>
+                        <img src="https://i.pinimg.com/736x/72/97/e6/7297e6171717e7bfe46150db0d0c46d2.jpg" alt="Diagram showing a process flow for learning and execution." style="box-shadow: 0 8px 20px rgba(0,0,0,0.3);">
+                    </div>
+                    <div>
+                        <h4>Our Structured Approach to Trading Mastery</h4>
+                        <p>Our methodology is designed to guide you from foundational knowledge to consistent execution. We don't just teach strategies; we teach you how to think like a professional trader, manage your emotions, and adapt to changing market conditions.</p>
+                        <ul>
+                            <li><strong>Phase 1: Foundational Knowledge:</strong> Comprehensive modules covering market basics, terminology, and software setup.</li>
+                            <li><strong>Phase 2: Strategy Development:</strong> In-depth exploration of various trading strategies tailored to different market conditions and risk appetites.</li>
+                            <li><strong>Phase 3: Risk & Money Management:</strong> The core of sustainable trading – learn to protect capital and compound profits effectively.</li>
+                            <li><strong>Phase 4: Live Market Execution:</strong> Apply theory in real-time with live trading sessions, expert commentary, and trade breakdowns.</li>
+                            <li><strong>Phase 5: Performance Review & Adaptation:</strong> Analyze your trading journal, identify strengths and weaknesses, and continuously refine your approach for long-term growth.</li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <h3 style="text-align:center; margin-top: 80px; margin-bottom: 40px;">What Our Students Say</h3>
+                <div class="grid testimonials">
+                    <div class="card testimonial-card">
+                        <p>"The risk management module alone was worth the entire course fee. I'm finally trading with a plan instead of my emotions. A true game-changer."</p>
+                        <footer>- David R. (Pro Trader)</footer>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"I was a complete beginner and felt intimidated. The instructors at Apex made everything so clear. The live sessions are fantastic for seeing theory put into practice."</p>
+                        <footer>- Sarah L. (Beginner Course)</footer>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"The personalized mentorship helped me identify and fix my biggest trading mistakes. My consistency has improved dramatically since joining Apex!"</p>
+                        <footer>- Mark T. (VIP Elite)</footer>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Core Trading Philosophy (Strategies) -->
+        <section id="live-strategies" class="section" style="background-color: var(--light-bg);">
+            <div class="container">
+                <div class="section-title"><h2>Our Core Trading Philosophy</h2></div>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="card">
+                        <h4>Live Trading Sessions: Learn by Doing</h4>
+                        <img src="https://i.pinimg.com/736x/e0/1a/50/e01a50607d417674500ebe5c3511e301.jpg" alt="Person actively trading with multiple screens" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Theory is one thing, execution is another. Join our experts in live, daily sessions where we analyze the market in real-time, identify opportunities, and execute trades, explaining every step of the process. Witness strategies unfold live!</p>
+                    </div>
+                    <div class="card">
+                        <h4>Iron-Clad Risk Management: Protect Your Capital</h4>
+                        <img src="https://i.pinimg.com/736x/26/5c/df/265cdf21cbdc5a2d6b17bf47399c8aae.jpg" alt="Security lock on a financial graph" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Capital preservation is paramount. We teach you iron-clad risk management rules, including position sizing, setting stop-losses, and understanding risk-to-reward ratios to ensure you stay in the game long-term. No more reckless trades.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Systematic Money Management: Grow Intelligently</h4>
+                        <img src="https://i.pinimg.com/736x/03/07/f1/0307f1582a68df2669d4acecc06a6de7.jpg" alt="Chart showing compounding growth" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Grow your account intelligently. Learn proven money management strategies to compound your winnings effectively while protecting your capital from significant drawdowns. We show you how to scale your success responsibly.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Precision Execution: Timely Trades</h4>
+                      <center><img src="https://i.pinimg.com/736x/73/27/d8/7327d8931f191472d916eabb861bedf2.jpg" alt="Stopwatch on a trading chart" style="margin-bottom: 15px;" width="400px" heigth="200px"></center>
+                        <p>Master the art of timely entries and exits. Our training emphasizes understanding market liquidity and order flow to ensure your trades are executed with precision, minimizing slippage and maximizing profit potential.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trading Courses Section -->
+        <section id="courses" class="section">
+            <div class="container">
+                <div class="section-title"><h2>Comprehensive Trading Courses</h2></div>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="card course-card">
+                        <h4>Price Action & Market Structure</h4>
+                        <img src="https://i.pinimg.com/736x/89/75/d8/8975d81166d184eba73ff4b4d51fd5ab.jpg" alt="Candlestick chart with lines" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Learn to read raw price action, identify true trends, reversals, and consolidation patterns. Understand supply and demand zones without relying heavily on indicators. This is the foundation of institutional trading.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>Dive deep into concepts like Higher Highs/Lower Lows, Break of Structure (BOS), Change of Character (ChOC), Order Blocks, and Liquidity. Master how to interpret market momentum directly from the charts.</p>
+                        </div>
+                    </div>
+                    <div class="card course-card">
+                        <h4>Fair Value Gaps (FVG) & Imbalance</h4>
+                        <img src="https://i.pinimg.com/736x/a6/e3/9e/a6e39e0cb991e278abf838fe8a03cb37.jpg" alt="Charts showing gaps in pricing" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Understand how large institutions leave "footprints" on the chart. Learn to identify and trade Fair Value Gaps (FVG) and market imbalances for high-probability entries and exits, a key "Smart Money" concept.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>This module teaches you to spot price inefficiencies where smart money filled or created orders. Learn to use FVGs as targets, entries, and confirmation points, greatly improving your precision.</p>
+                        </div>
+                    </div>
+                    <div class="card course-card">
+    <h4>Elliott Wave Theory</h4>
+    <img src="https://i.pinimg.com/736x/d5/50/16/d550167e40d6762542dba1bfa8caa5a5.jpg" alt="Wave pattern in market chart" style="margin-bottom: 15px;" width="400px" heigth="200px">
+    <p>Master the psychological rhythm of the market. Elliott Wave Theory helps you understand crowd behavior and predict potential market moves using recurring wave patterns.</p>
+    <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+    <div class="read-more-content">
+        <p>Learn how impulsive and corrective waves form market cycles. This module will teach you to count waves accurately, apply Fibonacci levels, and forecast trend continuations and reversals with confidence.</p>
+    </div>
+</div>
+
+                    <div class="card course-card">
+                        <h4>Relative Strength Index (RSI) Mastery</h4>
+                        <img src="https://i.pinimg.com/736x/58/8b/f2/588bf24b133408255d597be74089717a.jpg" alt="RSI indicator on a trading chart" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Go beyond basic overbought/oversold readings. Learn advanced RSI divergence, hidden divergence, and how to use RSI as a confluence tool with price action for powerful trade confirmations.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>Discover how RSI can signal trend weakness or strength, potential reversals, and confirm your market structure analysis. Avoid common pitfalls and use this popular indicator effectively.</p>
+                        </div>
+                    </div>
+                    <div class="card course-card">
+                        <h4>Technical Analysis Fundamentals</h4>
+                        <img src="https://i.pinimg.com/736x/1d/b8/d4/1db8d45736af495ed6f320ca31325cfd.jpg" alt="Hand drawing on a financial chart" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>The complete foundation for understanding market behavior. Learn how price action, volume, and momentum work together. Master chart patterns, trend lines, and support/resistance for informed decisions.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>This is the bedrock of our trading philosophy, combining all elements into a cohesive analytical process for robust decision-making. Essential for every aspiring trader.</p>
+                        </div>
+                    </div>
+                    <div class="card course-card">
+                        <h4>Chart Analysis & Trend Identification</h4>
+                        <img src="https://i.pinimg.com/736x/79/3f/ac/793fac886a97a64a39f02ad88855decb.jpg" alt="Multiple trading charts on a screen" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Go beyond patterns to understand market structure, trend analysis, and dynamic support/resistance zones. Learn to read the 'story' of the price chart to make informed decisions and identify supply and demand.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>Develop an eye for critical turning points and areas of interest. This course empowers you to make independent analytical judgments based on pure chart dynamics.</p>
+                        </div>
+                    </div>
+                  <center><div class="card course-card">
+                        <h4>News-Based & Fundamental Analysis</h4>
+                       <img src="https://i.pinimg.com/736x/d4/7e/f1/d47ef110f7074f3422847cfe6854c781.jpg" alt="Newspaper with graphs" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <p>Understand how to trade economic reports, earnings seasons, and geopolitical events. Learn to differentiate market noise from impactful news and manage the associated volatility effectively.</p>
+                        <button class="read-more-btn">Read More <i class="material-icons">expand_more</i></button>
+                        <div class="read-more-content">
+                            <p>This module helps you combine fundamental understanding with technical precision. Learn to anticipate market reactions to high-impact events and position your trades accordingly.</p>
+                        </div>
+                    </div>
+                </div></center>
+                <div class="card" style="margin-top: 40px;">
+                    <h3>Blending Technical and Fundamental Analysis</h3>
+                    <p>While <strong>Technical Analysis</strong> focuses on historical price data and chart patterns to predict future movements, <strong>Fundamental Analysis</strong> assesses a security's intrinsic value by examining economic, financial, and qualitative factors (like news, company reports, economic data). At Apex Trading Academy, we teach you how to blend both approaches. This synergistic strategy provides a more comprehensive market view, helping you identify higher-probability setups and understand the 'why' behind market moves, leading to more informed and confident trading decisions.</p>
+                </div>
+            </div> <br>
+            <center> <div>
+            <a href="#fees" class="btn-primary" style="display: inline-block; width: auto; padding: 15px 30px;">Fees</a>
+            </div></center>
+        </section>
+
+        <!-- Smart Money Concepts Section -->
+        <section id="smart-money" class="section" style="background-color: var(--light-bg);">
+            <div class="container">
+                <div class="section-title"><h2>Smart Money Concepts: Trading Like Institutions</h2></div>
+                <div class="grid grid-2-cols">
+                    <div>
+                        <h3>Unlock the Secrets of Institutional Trading</h3>
+                        <p>At Apex JwJtp Trading Academy, we demystify the strategies employed by "smart money" – large institutional investors and professional traders. This isn't about mere technical indicators; it's about understanding market manipulation, liquidity cycles, and how to position yourself alongside, not against, the big players. Our program delves deep into:</p>
+                        <ul>
+                            <li><strong>Order Flow Analysis:</strong> Reading the footprints of institutional activity, understanding buying and selling pressure.</li>
+                            <li><strong>Liquidity Concepts:</strong> Identifying areas where smart money enters and exits the market, often at retail stop-loss zones.</li>
+                            <li><strong>Market Structure Mastery:</strong> Understanding true trends and reversals beyond simple lines, using advanced concepts like swing points and break of structures.</li>
+                            <li><strong>Psychological Edge:</strong> Developing the mindset of a professional trader, overcoming emotional biases, and sticking to your plan.</li>
+                        </ul>
+                        <p>By learning these advanced concepts, you'll gain a profound edge, allowing you to anticipate market moves, improve your entry and exit timing, and significantly enhance your risk-adjusted returns.</p>
+                    </div>
+                    <div class="pyramid-container">
+                        <div class="pyramid">
+                            <div class="pyramid-level" style="background: linear-gradient(45deg, var(--secondary-color), #34d399);">Consistent Profitability & ROI</div>
+                            <div class="pyramid-level">Multiplying Capital & Compounding</div>
+                            <div class="pyramid-level">Cash Flow & Debt Strategies (Safe Use)</div>
+                            <div class="pyramid-level">Money Chain & Institutional Liquidity</div>
+                            <div class="pyramid-level">Advanced Risk Management & Stop Risk</div>
+                            <div class="pyramid-level" style="background: linear-gradient(45deg, var(--primary-color), #818cf8);">Foundation: Technical Analysis & Psychology</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" style="margin-top: 40px;">
+                    <h3>Key Concepts: The Money Tree of Wealth</h3>
+                    <p>Understanding "Smart Money" is the key to building your own "Money Tree." It starts with rigorous **Stop Risk** (capital preservation) as the foundation. Building on this, you learn about the **Money Chain** and how institutional **Cash Flow** dictates market movements. We teach you safe **Debt Strategies** to leverage capital for growth and how to identify high **ROI (Return on Investment)** opportunities. The pinnacle is **Multiplying Capital** through the power of **Compounding**, leading to **Safe, Long-Term Growth**. This comprehensive approach ensures you're not just trading, but building sustainable wealth.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blogs Section -->
+        <section id="blogs" class="section">
+            <div class="container">
+                <div class="section-title"><h2>Insights from Our Blog</h2></div>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="card blog-post">
+                        <img src="https://i.pinimg.com/736x/10/81/cb/1081cbe771e99b14a85b09cc26706900.jpg" alt="Person writing on a notepad" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <h4>The Psychology of a Winning Trader</h4>
+                        <p class="text-dark">Discover how emotional intelligence and disciplined decision-making separate profitable traders from the rest. Learn to manage fear and greed.</p>
+                        <a href="#" class="read-more-btn" style="color: var(--secondary-color);">Read Article <i class="material-icons">arrow_forward</i></a>
+                    </div>
+                    <div class="card blog-post">
+                        <img src="https://i.pinimg.com/736x/77/bf/87/77bf873ee74c257de84d96ae43eacfeb.jpg" alt="Trading screens showing charts" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <h4>Mastering Breakout Strategies in Volatile Markets</h4>
+                        <p class="text-dark">Explore advanced techniques for trading market breakouts, minimizing false signals, and maximizing profits during high-volatility periods.</p>
+                        <a href="#" class="read-more-btn" style="color: var(--secondary-color);">Read Article <i class="material-icons">arrow_forward</i></a>
+                    </div>
+                    <div class="card blog-post">
+                        <img src="https://i.pinimg.com/736x/ba/1e/4b/ba1e4b3acf104809621c4047f689e621.jpg" alt="Graph with uptrend" style="margin-bottom: 15px;" width="400px" heigth="200px">
+                        <h4>Decoding Institutional Order Flow with Price Action</h4>
+                        <p class="text-dark">A deep dive into how large orders move the market and how you can identify these footprints using simple price action principles.</p>
+                        <a href="#" class="read-more-btn" style="color: var(--secondary-color);">Read Article <i class="material-icons">arrow_forward</i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fees & Investment Plans Section -->
+        <section id="fees" class="section">
+            <div class="container">
+                <div class="section-title"><h2>Our Fees & Plans</h2></div>
+                   <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div class="card">
+                        <h3 style="color: var(--primary-color);">Starter Pack</h3>
+                        <p class="text-light">Perfect for beginners to grasp the basics.</p>
+                        <h2 style="margin: 15px 0;">$346<span style="font-size: 0.7em; color: var(--text-dark);">/month</span></h2>
+                        <ul>
+                            <li>Access to Core Courses (Strategies, Patterns)</li>
+                            <li>Weekly Live Q&A Sessions</li>
+                            <li>Basic Trading Journal Templates</li>
+                            <li>Community Forum Access</li>
+                        </ul>
+                        <button class="btn-primary" style="margin-top: 20px;">Choose Plan</button>
+                    </div>
+                    <div class="card" style="border: 2px solid var(--secondary-color); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);">
+                        <h3 style="color: var(--secondary-color);">Professional Trader</h3>
+                        <p class="text-light">Comprehensive training for serious traders.</p>
+                        <h2 style="margin: 15px 0;">$799<span style="font-size: 0.7em; color: var(--text-dark);">/month</span></h2>
+                        <ul>
+                            <li>All Starter Pack Features</li>
+                            <li>Full Access to Advanced Courses (Smart Money, Technical Analysis)</li>
+                            <li>Daily Live Trading Sessions</li>
+                            <li>Dedicated Discord Community Access</li>
+                            <li>Monthly 1-on-1 Mentorship Call</li>
+                        </ul>
+                        <button class="btn-primary" style="background-color: var(--secondary-color); margin-top: 20px;">Go Pro</button>
+                    </div>
+                    <div class="card">
+                        <h3 style="color: var(--accent-color);">VIP Elite</h3>
+                        <p class="text-light">Personalized coaching for accelerated growth.</p>
+                        <h2 style="margin: 15px 0;">$1499<span style="font-size: 0.7em; color: var(--text-dark);">/month</span></h2>
+                        <ul>
+                            <li>All Professional Trader Features</li>
+                            <li>Unlimited 1-on-1 Mentorship</li>
+                            <li>Customized Trading Plan Development</li>
+                            <li>Priority Support</li>
+                            <li>Exclusive VIP Webinars</li>
+                        </ul>
+                        <button class="btn-primary" style="margin-top: 20px; background-color: var(--accent-color);">Book Now</button>
+                    </div>
+                </div>
+            </div><br>
+       <center> <div>
+            <a href="#journal" class="btn-primary" style="display: inline-block; width: auto; padding: 15px 30px;">Contact Us</a>
+            </div></center>
+        </section>
+
+        <!-- Trading Journal Section -->
+        <section id="journal" class="section" style="background-color: var(--light-bg);">
+            <div class="container">
+                <div class="section-title"><h2>Your Trading Journal & Live Market Updates</h2></div>
+                <div class="grid grid-2-cols" style="align-items: flex-start;">
+                    <div>
+                        <h3>The Power of a Trading Journal</h3>
+                        <img src="https://i.pinimg.com/736x/3b/5a/1a/3b5a1aaf0f175a84fc33387e77e4e1cd.jpg" alt="Journal and trading desk" style="margin-bottom: 20px;" width="400px" heigth="200px">
+                        <p>A meticulous trading journal is your most valuable tool for self-improvement. It's where you record every trade, your rationale, emotions, and outcomes. This practice fosters discipline, helps you identify recurring mistakes, and refines your strategies over time. At Apex, we provide templates and guidance to make journaling an integral part of your trading routine.</p>
+                        <ul>
+                            <li><strong>Track Your Performance:</strong> Analyze profit/loss, win rate, and average trade size.</li>
+                            <li><strong>Identify Patterns:</strong> Spot what works and what doesn't in your trading.</li>
+                            <li><strong>Manage Emotions:</strong> Record your psychological state during trades to understand emotional biases.</li>
+                            <li><strong>Refine Strategies:</strong> Use data-driven insights to adapt and improve your trading plan.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Live Market News Feed: Stay Ahead</h3>
+                        <img src="https://i.pinimg.com/736x/c3/d2/00/c3d200aaa910b2a76619f443040a306d.jpg" alt="Live news ticker" style="margin-bottom: 20px;" width="400px" heigth="200px">
+                        <p>Real-time market news is critical for informed decisions. While we provide comprehensive analysis, staying updated with breaking news is key. Below is a simulated feed showcasing major market events, including updates relevant to Indian markets (Nifty, Sensex) and global forex pairs.</p>
+                        <div id="marketNewsFeed" class="news-box">
+                            <!-- News items will be dynamically inserted here by JS (currently static for demonstration) -->
+                            <div class="news-item">
+                                <span class="time">12:05 PM IST</span>
+                                <p><strong>Indian Equities:</strong> Nifty crosses 23,800, Sensex gains 450 pts. IT and banking sectors lead gains.</p>
+                                <img src="https://placehold.co/300x150/10b981/ffffff?text=Nifty+Chart" alt="Nifty chart snippet" style="width: 100%; height: auto; margin-top: 10px; border-radius: 8px;" width="400px" heigth="200px">
+                            </div>
+                            <div class="news-item">
+                                <span class="time">11:45 AM GMT (Forex)</span>
+                                <p><strong>Forex:</strong> EUR/USD dips after weaker-than-expected Eurozone inflation data. Analysts foresee further downside.</p>
+                                <img src="https://placehold.co/300x150/4f46e5/ffffff?text=EUR/USD+Chart" alt="EUR/USD chart snippet" style="width: 100%; height: auto; margin-top: 10px; border-radius: 8px;" width="400px" heigth="200px">
+                            </div>
+                            <div class="news-item">
+                                <span class="time">10:30 AM IST</span>
+                                <p><strong>Commodities:</strong> Crude oil futures rise on global supply concerns. Brent crude testing $85/barrel.</p>
+                                <img src="https://placehold.co/300x150/f59e0b/ffffff?text=Crude+Oil" alt="Oil barrel image" style="width: 100%; height: auto; margin-top: 10px; border-radius: 8px;" width="400px" heigth="200px">
+                            </div>
+                            <div class="news-item">
+                                <span class="time">9:00 AM EST (Global)</span>
+                                <p><strong>Global Markets:</strong> Asian markets close mixed; European indices open flat ahead of Fed remarks.</p>
+                                <img src="https://placehold.co/300x150/94a3b8/ffffff?text=World+Map" alt="World map with financial indicators" style="width: 100%; height: auto; margin-top: 10px; border-radius: 8px;" width="400px" heigth="200px">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+       
+
+                   <center> </div>
+                    <div>
+                        <h3>Reach Us Directly</h3>
+                        <p class="text-dark" style="margin-bottom: 20px;">You can also reach us through the following channels:</p>
+                        <div class="card" style="background-color: var(--dark-bg); padding: 25px;">
+                            <p style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;"><i class="material-icons" style="color: var(--secondary-color);">phone</i> <strong>Phone:</strong> <a href="tel:+917708516747">+91 7708516747</a></p>
+                            <p style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;"><i class="material-icons" style="color: var(--secondary-color);">email</i> <strong>Email:</strong> <a href="mailto:jwjtpresearcheducoorg@gmail.com">jwjtpresearcheducoorg@gmail.com</a></p>
+                            <p style="display: flex; align-items: flex-start; gap: 10px;"><i class="material-icons" style="color: var(--secondary-color);">location_on</i> <strong>Address:</strong> 7th Cross Downtown Road, Dubai-UAE-123234</p>
+                        </div>
+                        <center><img src="https://i.pinimg.com/736x/27/a9/eb/27a9eb1b37dd69ad89a48ebbb41bc2be.jpg" alt="World map with connecting lines, representing global reach" style="margin-top: 30px; box-shadow: 0 8px 20px rgba(0,0,0,0.3);" width="400px" heigth="200px"></center>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main></center>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <p style="color: var(--text-dark);">&copy; 2025 Apex JwJtp Trading Academy. All rights reserved.</p>
+                <a href="#" id="privacyPolicyLink">Privacy Policy</a>
+                <a href="#" id="accessibilityStatementLink">Accessibility Statement </a>
+            </div>
+            <p class="text-dark">Disclaimer: Trading involves significant risk and is not suitable for all investors. Past performance is not indicative of future results.</p>
+        </div>
+    </footer>
+
+    <!-- Policy & Accessibility Modals (Hidden by default, shown with JS) -->
+    <div id="privacyPolicyModal" class="form-page-wrapper hidden" style="background: rgba(0,0,0,0.8); position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 3000;">
+        <div class="form-container" style="max-width: 800px;">
+            <h2 style="text-align: center; color: white; margin-bottom: 30px;">Privacy Policy</h2>
+            <div class="policy-content">
+              <center><img src="https://i.pinimg.com/736x/ec/76/35/ec763563f06c36c86f5df80bc88ecd36.jpg" alt="Privacy policy icon or image" style="margin-bottom: 20px;" width="600px" heigth="300px"></center>
+                <h3>1. Information We Collect</h3>
+                <p>We collect information you provide directly to us when you create an account, subscribe to our services, or contact us. This may include your name, email address, password, and payment information. We also automatically collect certain information when you visit, use, or navigate our Services (like your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information).</p>
+                <h3>2. How We Use Your Information</h3>
+                <p>We use the information to provide, maintain, and improve our services, process transactions, send you technical notices, updates, security alerts, and support messages, and to respond to your comments, questions, and requests. We may also use it for analytics, to monitor usage trends, and to ensure the security of our platform.</p>
+                <h3>3. Information Sharing</h3>
+                <p>We do not share your personal information with third parties except as necessary to provide our services (e.g., payment processors), comply with legal obligations (like court orders or government requests), or with your explicit consent. We may share anonymized or aggregated data that cannot be used to identify you for analytics or research purposes.</p>
+                <h3>4. Data Security</h3>
+                <p>We implement a variety of security measures to maintain the safety of your personal information when you place an order or enter, submit, or access your personal information. These include encryption, firewalls, and secure socket layer technology (SSL). However, no method of transmission over the Internet or method of electronic storage is 100% secure.</p>
+                <h3>5. Your Rights</h3>
+                <p>You have the right to access, correct, update, or delete your personal data. You can also object to the processing of your personal data, ask us to restrict processing of your personal data or request portability of your personal data. Please contact us to exercise these rights.</p>
+                <p>For more detailed information, please contact us directly at <a href="mailto:support@jwjtpresearcheducoorg@gmail.com">support@jwjtpresearcheducoorg@gmail.com</a>.</p>
+            </div>
+            <button class="btn-primary" id="closePrivacyModal" style="margin-top: 30px;">Close</button>
+        </div>
+    </div>
+
+    <div id="accessibilityStatementModal" class="form-page-wrapper hidden" style="background: rgba(0,0,0,0.8); position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 3000;">
+        <div class="form-container" style="max-width: 800px;">
+            <h2 style="text-align: center; color: white; margin-bottom: 30px;">Accessibility Statement</h2>
+            <div class="policy-content">
+                <img src="https://i.pinimg.com/736x/4d/c4/fb/4dc4fbab5f67e60507f5695e7de4295b.jpg" alt="Accessibility icons on a screen" style="margin-bottom: 20px;" width="600px" heigth="200px">
+                <h3>Our Commitment to Accessibility</h3>
+                <p>Apex JwJtp Trading Academy is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to make our website available to all.</p>
+                <h3>Measures to Support Accessibility</h3>
+                <p>We take the following measures to ensure accessibility of Apex Trading Academy website:</p>
+                <ul>
+                    <li>Include accessibility as part of our mission statement.</li>
+                    <li>Include accessibility in our internal policies.</li>
+                    <li>Provide continual accessibility training for our staff.</li>
+                    <li>Employ formal accessibility quality assurance methods.</li>
+                    <li>Utilize semantic HTML for clear structure.</li>
+                    <li>Ensure sufficient color contrast.</li>
+                    <li>Provide alternative text for all meaningful images.</li>
+                    <li>Make forms navigable and usable with a keyboard.</li>
+                </ul>
+                <h3>Feedback</h3>
+                <p>We welcome your feedback on the accessibility of Apex Trading Academy website. If you encounter accessibility barriers on Apex Trading Academy website, please contact us:</p>
+                <p>Email: <a href="mailto:accessibility@jwjtpresearcheducoorg@gmail.com">accessibility@jwjtpresearcheducoorg@gmail.com</a></p>
+                <p>We try to respond to feedback within 5 business days.</p>
+            </div>
+            <button class="btn-primary" id="closeAccessibilityModal" style="margin-top: 30px;">Close</button>
+        </div>
+    </div>
+
+    <script>
+        
+document.addEventListener('DOMContentLoaded', () => {
+    // Page references
+    const signupPage = document.getElementById('signupPage');
+    const loginPage = document.getElementById('loginPage');
+    const homePage = document.getElementById('homePage');
+
+    // Form references
+    const signupForm = document.getElementById('signupForm');
+    const loginForm = document.getElementById('loginForm');
+    
+    // Button and link references
+    const switchToLoginLink = document.getElementById('switchToLogin');
+    const switchToSignupLink = document.getElementById('switchToSignup');
+    const logoutBtn = document.getElementById('logoutBtn');
+    
+    // Notification reference
+    const notification = document.getElementById('notification');
+
+    // --- CORE VIEW-SWITCHING LOGIC ---
+    const showLoginPageView = () => {
+        signupPage.classList.add('hidden');
+        homePage.classList.add('hidden');
+        loginPage.classList.remove('hidden');
+        window.scrollTo(0, 0); // 🔑 Reset scroll
+    };
+
+    const showSignupPageView = () => {
+        loginPage.classList.add('hidden');
+        homePage.classList.add('hidden');
+        signupPage.classList.remove('hidden');
+        window.scrollTo(0, 0); // 🔑 Reset scroll
+    };
+
+    const showHomePageView = () => {
+        signupPage.classList.add('hidden');
+        loginPage.classList.add('hidden');
+        homePage.classList.remove('hidden');
+        window.scrollTo(0, 0); // 🔑 Reset scroll
+    };
+
+    // --- SEQUENTIAL FLOW EVENT LISTENERS ---
+    signupForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('signupEmail').value.trim().toLowerCase();
+        if (localStorage.getItem(email)) {
+            showNotification('Account already exists. Please log in.', 'error');
+            showLoginPageView();
+            return;
+        }
+        localStorage.setItem(email, JSON.stringify({ 
+            username: document.getElementById('signupUsername').value.trim(), 
+            password: document.getElementById('signupPassword').value 
+        }));
+        showNotification('Signup successful! Please log in.', 'success');
+        signupForm.reset();
+        showLoginPageView();
+    });
+
+    loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+        const password = document.getElementById('loginPassword').value;
+        const userDataString = localStorage.getItem(email);
+        const userData = userDataString ? JSON.parse(userDataString) : null;
+
+        if (userData && userData.password === password) {
+            showNotification(`Welcome back, ${userData.username}!`, 'success');
+            loginForm.reset();
+            showHomePageView();
+        } else {
+            showNotification('Invalid email or password.', 'error');
+        }
+    });
+    
+    logoutBtn.addEventListener('click', () => {
+        showLoginPageView();
+        showNotification('You have been logged out.', 'success');
+    });
+
+    // --- HELPER AND UI EVENT LISTENERS ---
+    switchToLoginLink.addEventListener('click', showLoginPageView);
+    switchToSignupLink.addEventListener('click', showSignupPageView);
+
+    const showNotification = (message, type = 'success') => {
+        notification.textContent = message;
+        notification.className = type;
+        notification.classList.add('show');
+        setTimeout(() => {
+            notification.classList.remove('show');
+        }, 3000);
+    };
+    
+    document.querySelectorAll('.toggle-password').forEach(button => {
+        button.addEventListener('click', () => {
+            const passwordInput = button.previousElementSibling;
+            const icon = button.querySelector('i');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                icon.textContent = 'visibility_off';
+            } else {
+                passwordInput.type = 'password';
+                icon.textContent = 'visibility';
+            }
+        });
+    });
+
+    // --- Read More Buttons for Courses (Expand/Collapse Content) ---
+    document.querySelectorAll('.read-more-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            const content = button.nextElementSibling; // The .read-more-content div
+            button.classList.toggle('active'); // Toggle active class for icon rotation
+            if (content.classList.contains('show')) {
+                content.style.maxHeight = '0'; // Collapse
+                content.classList.remove('show');
+                button.innerHTML = 'Read More <i class="material-icons">expand_more</i>';
+            } else {
+                // Expand - set max-height to scrollHeight for smooth transition
+                content.style.maxHeight = content.scrollHeight + 'px';
+                content.classList.add('show');
+                button.innerHTML = 'Read Less <i class="material-icons">expand_less</i>';
+            }
+        });
+    });
+
+    // --- Smooth Scrolling for Navigation Links ---
+    document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault(); // Prevent default jump
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth' // Smooth scroll to section
+            });
+        });
+    });
+
+    // --- Policy & Accessibility Modal Functionality ---
+    privacyPolicyLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        privacyPolicyModal.classList.remove('hidden'); // Show modal
+        privacyPolicyModal.querySelector('.policy-content').scrollTop = 0; // Scroll to top
+    });
+
+    closePrivacyModal.addEventListener('click', () => {
+        privacyPolicyModal.classList.add('hidden'); // Hide modal
+    });
+
+    accessibilityStatementLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        accessibilityStatementModal.classList.remove('hidden'); // Show modal
+        accessibilityStatementModal.querySelector('.policy-content').scrollTop = 0; // Scroll to top
+    });
+
+    closeAccessibilityModal.addEventListener('click', () => {
+        accessibilityStatementModal.classList.add('hidden'); // Hide modal
+    });
+
+    // Close modals if clicking outside content (on the dark overlay)
+    privacyPolicyModal.addEventListener('click', (e) => {
+        if (e.target === privacyPolicyModal) {
+            privacyPolicyModal.classList.add('hidden');
+        }
+    });
+    accessibilityStatementModal.addEventListener('click', (e) => {
+        if (e.target === accessibilityStatementModal) {
+            accessibilityStatementModal.classList.add('hidden');
+        }
+    });
+});
+document.addEventListener('DOMContentLoaded', () => {
+    const marketNewsFeed = document.getElementById('marketNewsFeed');
+
+    const API_KEY = 'd208ck9r01qmbi8rj210d208ck9r01qmbi8rj21g'; // REPLACE WITH YOUR ACTUAL FINNHUB API KEY
+
+    // Finnhub API Endpoints for different categories
+    const FINNHUB_GENERAL_NEWS_ENDPOINT = `https://finnhub.io/api/v1/news?category=general&token=${API_KEY}`;
+    const FINNHUB_FOREX_NEWS_ENDPOINT = `https://finnhub.io/api/v1/news?category=forex&token=${API_KEY}`;
+    // Note: There isn't a direct "category=indian_market" for the general news endpoint on Finnhub's free tier.
+    // We'll fetch 'general' and filter, or fetch 'company news' for specific Indian stocks if available on your plan.
+    // For this example, we'll focus on 'general' and 'forex', assuming 'general' will include global news relevant to India.
+
+    // Function to create and append a single news item HTML
+    function createNewsItemHTML(item, categoryLabel = '') {
+        const newsItemDiv = document.createElement('div');
+        newsItemDiv.classList.add('news-item');
+
+        const date = new Date(item.datetime * 1000); // Finnhub datetime is UNIX timestamp in seconds
+        // Use 'en-IN' locale for time to potentially match Indian formats
+        const formattedTime = date.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', hour12: true });
+
+        // Add a category badge/label
+        const categoryBadge = categoryLabel ? `<span class="category-badge">${categoryLabel}</span> ` : '';
+
+        // Add a class for specific categories if you want to style them differently
+        if (categoryLabel) {
+            newsItemDiv.classList.add(`news-item--${categoryLabel.toLowerCase().replace(/\s+/g, '-')}`);
+        }
+
+        newsItemDiv.innerHTML = `
+            <span class="time">${formattedTime}</span>
+            ${categoryBadge}
+            <p><strong>${item.headline}</strong> ${item.summary || ''}</p>
+            ${item.image && item.image !== '' ? `<img src="${item.image}" alt="${item.headline}" style="width: 100%; height: auto; margin-top: 10px; border-radius: 8px;">` : ''}
+            ${item.url ? `<p><a href="${item.url}" target="_blank" rel="noopener noreferrer">Read more</a></p>` : ''}
+        `;
+        return newsItemDiv;
+    }
+
+    // Function to render news items by clearing and re-appending
+    function renderNews(newsItems) {
+        marketNewsFeed.innerHTML = ''; // Clear existing news
+        if (newsItems && newsItems.length > 0) {
+            // Sort news items by datetime (most recent first)
+            newsItems.sort((a, b) => b.datetime - a.datetime);
+
+            // Display a limited number of items to avoid overwhelming the user
+            const displayLimit = 10; // Show top 10 most recent news items
+            newsItems.slice(0, displayLimit).forEach(item => {
+                marketNewsFeed.appendChild(item.element); // Append the pre-built element
+            });
+        } else {
+            marketNewsFeed.innerHTML = '<p>No recent news available.</p>';
+        }
+    }
+
+    // Function to fetch news from a specific endpoint
+    async function fetchNewsCategory(endpoint, categoryLabel) {
+        try {
+            const response = await fetch(endpoint);
+            if (!response.ok) {
+                if (response.status === 429) {
+                    console.warn(`Finnhub API rate limit exceeded for ${categoryLabel} news. Retrying later...`);
+                }
+                throw new Error(`Finnhub API error for ${categoryLabel} news! status: ${response.status}`);
+            }
+            const data = await response.json();
+
+            // Attach the category label and create the HTML element immediately
+            return data.map(item => ({
+                ...item,
+                categoryLabel: categoryLabel,
+                element: createNewsItemHTML(item, categoryLabel)
+            }));
+        } catch (error) {
+            console.error(`Failed to fetch ${categoryLabel} news from Finnhub:`, error);
+            return []; // Return an empty array on error
+        }
+    }
+
+    // Main function to fetch all news types and update the feed
+    async function fetchAllMarketNews() {
+        // Fetch news for different categories concurrently
+        const [generalNews, forexNews] = await Promise.all([
+            fetchNewsCategory(FINNHUB_GENERAL_NEWS_ENDPOINT, 'General'),
+            fetchNewsCategory(FINNHUB_FOREX_NEWS_ENDPOINT, 'Forex')
+        ]);
+
+        // Combine all news items
+        let allNews = [...generalNews, ...forexNews];
+
+        // --- Basic filtering for Indian market keywords (optional) ---
+        // Since Finnhub's 'general' category covers global news, you can filter for keywords.
+        // This is a simple approach. A more robust solution might involve a dedicated Indian news API.
+        const indianKeywords = ['nifty', 'sensex', 'india', 'rbi', 'nse', 'bse', 'rupee', 'indian market', 'indian equities'];
+        const indianMarketNews = generalNews.filter(item =>
+            indianKeywords.some(keyword =>
+                item.headline.toLowerCase().includes(keyword) ||
+                (item.summary && item.summary.toLowerCase().includes(keyword))
+            )
+        ).map(item => ({ // Re-map to apply 'Indian Market' label
+            ...item,
+            categoryLabel: 'Indian Market',
+            element: createNewsItemHTML(item, 'Indian Market')
+        }));
+
+        // Now, combine all: Indian, Forex, and then general news that wasn't already tagged as Indian.
+        // To avoid duplicates, you might need to filter 'generalNews' further if an item appeared in 'indianMarketNews'.
+        // For simplicity here, we'll prioritize explicit Indian/Forex tags.
+        allNews = [
+            ...indianMarketNews, // Indian market news from filtered general news
+            ...forexNews,        // Forex specific news
+            // Filter out general news items that were already tagged as 'Indian Market'
+            ...generalNews.filter(genItem => !indianMarketNews.some(indItem => indItem.id === genItem.id)) // Assuming 'id' exists to prevent duplicates
+        ];
+
+
+        renderNews(allNews);
+        console.log("All market news updated.");
+    }
+
+    // Initial fetch when the page loads
+    fetchAllMarketNews();
+
+    // Set interval to update news every 3 minutes
+    const UPDATE_INTERVAL_MS = 3 * 60 * 1000;
+    setInterval(fetchAllMarketNews, UPDATE_INTERVAL_MS);
+});
+     /* <!-- Success message -->*/
+ /* <div id="success-message">✅ Message sent successfully! Redirecting to Contact page...</div>*/
+
+ // After successful login:
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+</body>
+</html>
